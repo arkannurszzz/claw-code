@@ -1,0 +1,16 @@
+node_modules
+.next/
+out/
+build
+.DS_Store
+*.pem
+.vscode
+npm-debug.log*
+.env
+.env*.local
+*.tsbuildinfo
+coverage
+
+# Local data writes (clicks, link cache)
+/data/*.json
+!/data/.gitkeep
